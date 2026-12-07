@@ -1,0 +1,86 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+p {
+    margin: 1em !important;
+}
+
+h2, h3 {
+    color: #00008B; /* Hex code for dark blue */
+}
+
+/* Main menu styles */
+.menu {
+    list-style: none;
+    #background-color: #333;
+    background-color: #008080;
+    display: flex;
+}
+
+ol li {
+    margin-bottom: 1em; /* Adds a blank line after each <li> */
+}
+
+.menu > li {
+    position: relative;
+}
+
+.menu > li > a {
+    display: block;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    #background-color: #333;
+    background-color: #008080;
+}
+
+/* Hover effect for top-level items */
+.menu > li > a:hover {
+    background-color: #111;
+}
+
+/* Submenu styles */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #444;
+    list-style: none;
+    min-width: 200px;
+    z-index: 1000;
+}
+
+.submenu > li > a {
+    color: white;
+    padding: 10px 20px;
+    display: block;
+    text-decoration: none;
+}
+
+/* Hover effect for submenu items */
+.submenu > li > a:hover {
+    background-color: #555;
+}
+
+/* Show submenu on hover */
+.menu > li:hover .submenu {
+    display: block;
+}
+
+       body {
+            font-family: Arial, sans-serif;
+        }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensures borders are included in element size */
+}

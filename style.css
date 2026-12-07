@@ -1,0 +1,204 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.title-large {
+    font-size: 1.8em;
+    color: darkblue;
+    font-family: "Times New Roman", Times, serif;
+    font-style: italic;
+}
+
+.title-medium {
+    font-size: 1.3em;
+    color: darkblue;
+    font-family: "Helvetica", Arial, sans-serif;
+}
+
+@media (min-width: 600px) {
+.title-large {
+    font-size: 3em;
+    color: darkblue;
+    font-family: "Times New Roman", Times, serif;
+    font-style: italic;
+}
+
+.title-medium {
+    font-size: 1.75em;
+    color: darkblue;
+    font-family: "Helvetica", Arial, sans-serif;
+}
+}
+
+
+p {
+    margin: 1em !important;
+}
+
+h2, h3 {
+    color: #00008B; /* Hex code for dark blue */
+}
+
+/* Ordered list styles */
+ol li {
+    margin-bottom: 1em; /* Adds a blank line after each <li> */
+}
+
+/* Large Screen Menu Styles */
+.menu {
+    list-style: none;
+    background-color: #008080;
+    display: flex;
+}
+
+.menu > li {
+    position: relative;
+}
+
+.menu > li > a {
+    display: block;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    background-color: #008080;
+}
+
+/* Hover effect */
+.menu > li > a:hover {
+    background-color: #111;
+}
+
+/* Submenu styles */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #444;
+    list-style: none;
+    min-width: 200px;
+    z-index: 1000;
+}
+
+.submenu > li > a {
+    color: white;
+    padding: 10px 20px;
+    display: block;
+    text-decoration: none;
+}
+
+.submenu > li > a:hover {
+    background-color: #555;
+}
+
+/* Show submenu on hover */
+.menu > li:hover .submenu {
+    display: block;
+}
+
+/* Hamburger menu button (only for small screens) */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    padding: 10px;
+    background: none;
+    border: none;
+ /* position: absolute; */
+    position: relative;
+ /* top: 10px; */
+ /* left: 10px; */
+    margin-top: 20px;  /* Adjust this value if needed */
+    left: auto;
+}
+
+.bar {
+    width: 30px;
+    height: 4px;
+    background-color: black;
+    margin: 3px 0;
+}
+
+.menu-text {
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 2px;
+}
+
+/* Mobile Menu (hidden by default) */
+.mobile-menu {
+    display: none;
+    background-color: #333;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    text-align: left;
+    padding-left: 20px;
+}
+
+.mobile-menu a {
+    display: block;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid #555;
+    text-align: left;
+}
+
+.mobile-menu a:hover {
+    background-color: #444;
+}
+
+/* Responsive Styles */
+@media (max-width: 600px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .mobile-menu {
+        display: none;
+    }
+
+    .menu {
+        display: none; /* Hide large menu */
+    }
+}
+
+@media (min-width: 769px) {
+    .hamburger {
+        display: none;
+    }
+
+    .menu {
+        display: flex;
+    }
+}
+
+/* Style for inert section headers in the mobile menu */
+.menu-header {
+    display: block;
+    padding: 10px 20px;
+    color: white;
+    background-color: #333;
+    border-bottom: 1px solid #555;
+    text-align: left;
+    font-weight: bold;
+    cursor: default; /* Makes it clear it's not clickable */
+}
+
+.responsive-family-images {
+    display: block;
+    max-width: calc(100vw - 20px); /* Ensures 10px margin on both sides */
+    height: auto; /* Maintains aspect ratio */
+    margin: 10px auto; /* Centers images and adds spacing between them */
+}
+

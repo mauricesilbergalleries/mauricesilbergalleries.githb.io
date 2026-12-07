@@ -1,0 +1,1 @@
+<center><p><hr><br>Copyright &copy; 2022–present Roger Silber, d/b/a Maurice Silber Galleries. All Rights Reserved.<p></center>

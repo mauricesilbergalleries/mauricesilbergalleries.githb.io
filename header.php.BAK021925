@@ -1,0 +1,32 @@
+<p><img src="images/banner8.jpg" style="width: 100%; height: auto;" alt="Maurice Silber and Paintings"></p>
+
+
+<center>
+<p>
+<font size="+5" color="darkblue" face="Brush Script MT"><i>Maurice Silber Galleries</i></font><br>
+<font size="+2" color="darkblue" face="arial, helvetica">An on-line Museum and Celebration of the Life and Work of</font><br>
+<font size="+2" color="darkblue" face="arial, helvetica">Maurice Silber (1922-1995)</font>
+</p>
+<p><font face="arial, helvetica"><i><b>Best viewed on a tablet or computer screen.</b></i></font></p>
+</center>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="http://mauricesilbergalleries.com">Home</a></li>
+            <li><a href="gallery.php">Gallery</a></li>
+            <li><a href="http://mauricesilbergalleries.com/AmericanArtistWatercolorPage.php">American Artist Magazine</a></li>
+            <li><a href="family-photos.php">Family Photos</a></li>
+            </li>
+            <li><a href="#">Maurice Silber Essays</a>
+                <ul class="submenu">
+                    <li><a href="photography.php">Photography</a></li>
+                    <li><a href="military-service.php">Military Service</a></li>
+                    <li><a href="architecture-and-design.php">Architecture and Design</a></li>
+                    <li><a href="business.php">Business</a></li>
+                    <li><a href="jewelry-design-and-manufacture.php">Jewelry Design and Manufacture</a></li>
+                    <li><a href="teaching-and-art.php">Teaching and Art</a></li>
+                </ul>
+            </li>
+            <li><a href="contact.php">Contact</a></li>
+        </ul>
+    </nav>
